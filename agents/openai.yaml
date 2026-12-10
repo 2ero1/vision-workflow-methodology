@@ -1,0 +1,4 @@
+interface:
+  display_name: "2D视觉项目全流程搭建"
+  short_description: "覆盖软件界面、算法、PLC通讯与交付的2D视觉全流程"
+  default_prompt: "使用 $vision-workflow-methodology 以证据、第一性原理和TOC约束分析本次2D视觉项目任务。"
